@@ -1,8 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Aplicación Base -->
+
+    <!-- Aplicación -->
     <string name="app_name">PeluCita</string>
 
-    <!-- Pantalla de Bienvenida -->
+    <!-- Pantalla de bienvenida -->
     <string name="welcome_slogan">Tu cita en la peluquería, sin llamadas</string>
     <string name="welcome_benefit_1">• Reserva tu cita en segundos</string>
     <string name="welcome_benefit_2">• Recibe promociones exclusivas</string>
@@ -21,7 +23,7 @@
     <string name="btn_signup">Registrarme</string>
     <string name="signup_go_signin">¿Ya tienes cuenta? Inicia sesión</string>
 
-    <!-- Login -->
+    <!-- Inicio de sesión -->
     <string name="signin_title">Bienvenido de nuevo</string>
     <string name="signin_subtitle">Inicia sesión para gestionar tus citas</string>
     <string name="btn_signin">Entrar</string>
@@ -38,9 +40,9 @@
     <string name="recovery_code_sent">Código de recuperación enviado</string>
 
     <!-- Inicio -->
-    <string name="title_home">Home</string>
+    <string name="title_home">Inicio</string>
 
-    <!-- Errorres y mensajes -->
+    <!-- Errores y mensajes -->
     <string name="error_invalid_email">Introduce un correo electrónico válido</string>
     <string name="error_name_short">El nombre debe tener al menos 3 caracteres</string>
     <string name="error_password_short">La contraseña debe tener al menos 8 caracteres</string>
@@ -48,5 +50,36 @@
     <string name="error_wrong_credentials">Correo o contraseña incorrectos</string>
     <string name="msg_account_created">Cuenta creada con éxito</string>
     <string name="msg_code_sent">Código enviado. Revisa tu bandeja de entrada</string>
+
+    <!-- Scaffold: menús y barra superior -->
+    <string name="menu_list">Servicios</string>
+    <string name="menu_contact">Contacto</string>
+    <string name="menu_preferences">Preferencias</string>
+    <string name="menu_logout">Cerrar sesión</string>
+    <string name="search">Buscar servicio</string>
+    <string name="sort">Ordenar</string>
+    <string name="add_item">Añadir servicio</string>
+    <string name="nav_open">Abrir menú</string>
+    <string name="nav_close">Cerrar menú</string>
+    <string name="favorite">Marcar como favorito</string>
+    <string name="price_format">%1$d €</string>
+    <string name="duration_format">%1$d min</string>
+    <string name="drawer_user_name">Ana García</string>
+    <string name="drawer_user_email">ana.garcia@correo.com</string>
+    <string name="user_image">Foto de perfil</string>
+
+    <!-- Contacto -->
+    <string name="contact_title">Contacta con PeluCita</string>
+    <string name="contact_call">Llamar</string>
+    <string name="contact_whatsapp">Enviar WhatsApp</string>
+    <string name="contact_email">Enviar email</string>
+    <string name="email_subject">Consulta desde la app PeluCita</string>
+    <string name="no_app_found">No hay ninguna aplicación para esta acción</string>
+
+    <!-- Preferencias -->
+    <string name="pref_title">Preferencias</string>
+    <string name="pref_language">Idioma (Español / Inglés)</string>
+    <string name="pref_theme">Tema (claro / oscuro)</string>
+    <string name="pref_notifications">Notificaciones (push / email)</string>
 
 </resources>
