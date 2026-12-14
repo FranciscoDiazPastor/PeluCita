@@ -77,4 +77,10 @@
         android:name="com.example.pelucita.fragments.ListFragment"
         android:label="@string/menu_list"
         tools:layout="@layout/fragment_list" />
+
+    <fragment
+        android:id="@+id/contactFragment"
+        android:name="com.example.pelucita.fragments.ContactFragment"
+        android:label="@string/menu_contact"
+        tools:layout="@layout/fragment_contact" />
 </navigation>
